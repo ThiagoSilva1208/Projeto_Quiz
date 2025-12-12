@@ -1,0 +1,144 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Marcelo\\Documents\\GITHuB\\ProjetoQuiz\\ProjetoQuiz\\Login\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FC1A6484-C76F-4178-8AC6-7315C6039C70}|Login\\Login.csproj|c:\\users\\marcelo\\documents\\github\\projetoquiz\\projetoquiz\\login\\login\\aboutbox2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC1A6484-C76F-4178-8AC6-7315C6039C70}|Login\\Login.csproj|solutionrelative:login\\aboutbox2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC1A6484-C76F-4178-8AC6-7315C6039C70}|Login\\Login.csproj|C:\\Users\\Marcelo\\Documents\\GITHuB\\ProjetoQuiz\\ProjetoQuiz\\Login\\login\\saudacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FC1A6484-C76F-4178-8AC6-7315C6039C70}|Login\\Login.csproj|solutionrelative:login\\saudacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC1A6484-C76F-4178-8AC6-7315C6039C70}|Login\\Login.csproj|C:\\Users\\Marcelo\\Documents\\GITHuB\\ProjetoQuiz\\ProjetoQuiz\\Login\\login\\aboutbox2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FC1A6484-C76F-4178-8AC6-7315C6039C70}|Login\\Login.csproj|solutionrelative:login\\aboutbox2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC1A6484-C76F-4178-8AC6-7315C6039C70}|Login\\Login.csproj|c:\\users\\marcelo\\documents\\github\\projetoquiz\\projetoquiz\\login\\login\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC1A6484-C76F-4178-8AC6-7315C6039C70}|Login\\Login.csproj|solutionrelative:login\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC1A6484-C76F-4178-8AC6-7315C6039C70}|Login\\Login.csproj|C:\\Users\\Marcelo\\Documents\\GITHuB\\ProjetoQuiz\\ProjetoQuiz\\Login\\login\\formcadastro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FC1A6484-C76F-4178-8AC6-7315C6039C70}|Login\\Login.csproj|solutionrelative:login\\formcadastro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC1A6484-C76F-4178-8AC6-7315C6039C70}|Login\\Login.csproj|c:\\users\\marcelo\\documents\\github\\projetoquiz\\projetoquiz\\login\\login\\formcadastro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC1A6484-C76F-4178-8AC6-7315C6039C70}|Login\\Login.csproj|solutionrelative:login\\formcadastro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC1A6484-C76F-4178-8AC6-7315C6039C70}|Login\\Login.csproj|C:\\Users\\Marcelo\\Documents\\GITHuB\\ProjetoQuiz\\ProjetoQuiz\\Login\\login\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FC1A6484-C76F-4178-8AC6-7315C6039C70}|Login\\Login.csproj|solutionrelative:login\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC1A6484-C76F-4178-8AC6-7315C6039C70}|Login\\Login.csproj|c:\\users\\marcelo\\documents\\github\\projetoquiz\\projetoquiz\\login\\login\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC1A6484-C76F-4178-8AC6-7315C6039C70}|Login\\Login.csproj|solutionrelative:login\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Login.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\Marcelo\\Documents\\GITHuB\\ProjetoQuiz\\ProjetoQuiz\\Login\\Login\\Login.cs",
+              "RelativeDocumentMoniker": "Login\\Login.cs",
+              "ToolTip": "C:\\Users\\TSSilva-InfI231\\Documents\\Aula19062024\\Login\\Login\\Login.cs [Projeto]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\TSSilva-InfI231\\Documents\\Aula19062024\\Login\\Login\\Login.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-12-12T21:21:32.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Login.cs",
+              "DocumentMoniker": "C:\\Users\\Marcelo\\Documents\\GITHuB\\ProjetoQuiz\\ProjetoQuiz\\Login\\Login\\Login.cs",
+              "RelativeDocumentMoniker": "Login\\Login.cs",
+              "ToolTip": "C:\\Users\\Marcelo\\Documents\\GITHuB\\ProjetoQuiz\\ProjetoQuiz\\Login\\Login\\Login.cs",
+              "RelativeToolTip": "Login\\Login.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAQwB4AAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T21:21:34.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormCadastro.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\Marcelo\\Documents\\GITHuB\\ProjetoQuiz\\ProjetoQuiz\\Login\\Login\\FormCadastro.cs",
+              "RelativeDocumentMoniker": "Login\\FormCadastro.cs",
+              "ToolTip": "C:\\Users\\TSSilva-InfI231\\Documents\\Aula19062024\\Login\\Login\\FormCadastro.cs [Projeto]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\TSSilva-InfI231\\Documents\\Aula19062024\\Login\\Login\\FormCadastro.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-12-12T21:21:34.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormCadastro.cs",
+              "DocumentMoniker": "C:\\Users\\Marcelo\\Documents\\GITHuB\\ProjetoQuiz\\ProjetoQuiz\\Login\\Login\\FormCadastro.cs",
+              "RelativeDocumentMoniker": "Login\\FormCadastro.cs",
+              "ToolTip": "C:\\Users\\Marcelo\\Documents\\GITHuB\\ProjetoQuiz\\ProjetoQuiz\\Login\\Login\\FormCadastro.cs",
+              "RelativeToolTip": "Login\\FormCadastro.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAAACcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T21:21:34.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AboutBox2.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\Marcelo\\Documents\\GITHuB\\ProjetoQuiz\\ProjetoQuiz\\Login\\Login\\AboutBox2.cs",
+              "RelativeDocumentMoniker": "Login\\AboutBox2.cs",
+              "ToolTip": "C:\\Users\\TSSilva-InfI231\\Documents\\Aula19062024\\Login\\Login\\AboutBox2.cs [Projeto]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\TSSilva-InfI231\\Documents\\Aula19062024\\Login\\Login\\AboutBox2.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-12-12T21:21:34.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AboutBox2.cs",
+              "DocumentMoniker": "C:\\Users\\Marcelo\\Documents\\GITHuB\\ProjetoQuiz\\ProjetoQuiz\\Login\\Login\\AboutBox2.cs",
+              "RelativeDocumentMoniker": "Login\\AboutBox2.cs",
+              "ToolTip": "C:\\Users\\Marcelo\\Documents\\GITHuB\\ProjetoQuiz\\ProjetoQuiz\\Login\\Login\\AboutBox2.cs",
+              "RelativeToolTip": "Login\\AboutBox2.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAG4AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T21:21:34.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Saudacao.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\Marcelo\\Documents\\GITHuB\\ProjetoQuiz\\ProjetoQuiz\\Login\\Login\\Saudacao.cs",
+              "RelativeDocumentMoniker": "Login\\Saudacao.cs",
+              "ToolTip": "C:\\Users\\TSSilva-InfI231\\Documents\\Aula19062024\\Login\\Login\\Saudacao.cs [Projeto]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\TSSilva-InfI231\\Documents\\Aula19062024\\Login\\Login\\Saudacao.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-12-12T21:21:34.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Marcelo\\Documents\\GITHuB\\ProjetoQuiz\\ProjetoQuiz\\Login\\Login\\Program.cs",
+              "RelativeDocumentMoniker": "Login\\Program.cs",
+              "ToolTip": "C:\\Users\\Marcelo\\Documents\\GITHuB\\ProjetoQuiz\\ProjetoQuiz\\Login\\Login\\Program.cs",
+              "RelativeToolTip": "Login\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T21:21:34.482Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
